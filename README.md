@@ -6,6 +6,8 @@
 
 Walk, bike, skydive or swing around campus and win back ten things stolen by the raccoons.
 
+Played by **500+ people** since launching in December 2026.
+
 [![Play now](https://img.shields.io/badge/Play_now-sfusimulator.com-a6192e?style=for-the-badge)](https://sfusimulator.com)
 
 ![three.js](https://img.shields.io/badge/three.js-000000?logo=threedotjs&logoColor=white)
