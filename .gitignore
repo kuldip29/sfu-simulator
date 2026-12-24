@@ -1,0 +1,20 @@
+node_modules/
+
+# Built by npm run build
+dist/
+server/public/index.html
+server/public/_headers
+
+# Local Cloudflare state and secrets
+.wrangler/
+.dev.vars
+.env*
+
+# Source scans, map extract and test screenshots
+raw/
+shots/
+__pycache__/
+
+.vscode/
+.DS_Store
+Thumbs.db
